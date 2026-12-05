@@ -1,70 +1,64 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="de">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>GitHub Pages Demo</title>
-  <style>
-    * { box-sizing: border-box; }
-    body {
-      margin: 0;
-      min-height: 100vh;
-      display: grid;
-      place-items: center;
-      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-      background: linear-gradient(135deg, #0f172a, #1e293b);
-      color: #f8fafc;
-    }
-    .card {
-      width: min(90%, 620px);
-      padding: 3rem;
-      text-align: center;
-      border: 1px solid rgba(255,255,255,.15);
-      border-radius: 24px;
-      background: rgba(255,255,255,.08);
-      backdrop-filter: blur(12px);
-      box-shadow: 0 20px 60px rgba(0,0,0,.35);
-    }
-    h1 { margin: 0 0 .75rem; font-size: clamp(2rem, 6vw, 3.5rem); }
-    p { color: #cbd5e1; line-height: 1.6; }
-    .status {
-      display: inline-flex;
-      align-items: center;
-      gap: .5rem;
-      margin-top: 1.5rem;
-      padding: .7rem 1rem;
-      border-radius: 999px;
-      background: rgba(34,197,94,.15);
-      color: #86efac;
-      font-weight: 600;
-    }
-    .dot {
-      width: 10px;
-      height: 10px;
-      border-radius: 50%;
-      background: #22c55e;
-      box-shadow: 0 0 12px #22c55e;
-    }
-    code {
-      padding: .2rem .45rem;
-      border-radius: 6px;
-      background: rgba(255,255,255,.1);
-      color: #e2e8f0;
-    }
-  </style>
+  <meta name="description" content="Portfolio von Eric Jost – Wirtschaftsinformatiker in Bern">
+  <title>Eric Jost – Portfolio</title>
+  <link rel="stylesheet" href="css/base.css">
+  <script type="module" src="js/main.js"></script>
 </head>
 <body>
-  <main class="card">
-    <h1>🚀 GitHub Pages</h1>
-    <p>
-      Your GitHub Pages deployment is working.
-      This is a simple static HTML demo with no external dependencies.
-    </p>
-    <div class="status">
-      <span class="dot"></span>
-      Page loaded successfully
-    </div>
-    <p><small>Served from <code>index.html</code></small></p>
+  <a class="skip-link" href="#main">Zum Inhalt springen</a>
+
+  <header class="site-header">
+    <nav class="nav" aria-label="Hauptnavigation">
+      <a class="nav__brand" href="#top">EJ</a>
+      <ul class="nav__list">
+        <li><a class="nav__link" href="#about">Über mich</a></li>
+        <li><a class="nav__link" href="#skills">Skills</a></li>
+        <li><a class="nav__link" href="#projects">Projekte</a></li>
+        <li><a class="nav__link" href="#golf">Golfwetter</a></li>
+        <li><a class="nav__link" href="#transit">ÖV</a></li>
+        <li><a class="nav__link" href="#contact">Kontakt</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section id="top" class="hero">
+      <p class="hero__eyebrow">Wirtschaftsinformatiker · Bern</p>
+      <h1 class="hero__title">Eric Jost</h1>
+      <p class="hero__lead">Ich verbinde Business und Technik.</p>
+    </section>
+
+    <section id="about" class="section" aria-labelledby="about-title">
+      <h2 id="about-title" class="section__title">Über mich</h2>
+    </section>
+
+    <section id="skills" class="section" aria-labelledby="skills-title">
+      <h2 id="skills-title" class="section__title">Skills</h2>
+    </section>
+
+    <section id="projects" class="section" aria-labelledby="projects-title">
+      <h2 id="projects-title" class="section__title">Projekte</h2>
+    </section>
+
+    <section id="golf" class="section" aria-labelledby="golf-title">
+      <h2 id="golf-title" class="section__title">Golfwetter</h2>
+    </section>
+
+    <section id="transit" class="section" aria-labelledby="transit-title">
+      <h2 id="transit-title" class="section__title">ÖV in deiner Nähe</h2>
+    </section>
+
+    <section id="contact" class="section" aria-labelledby="contact-title">
+      <h2 id="contact-title" class="section__title">Kontakt</h2>
+    </section>
   </main>
+
+  <footer class="site-footer">
+    <p>© 2026 Eric Jost</p>
+  </footer>
 </body>
 </html>
