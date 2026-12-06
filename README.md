@@ -40,5 +40,5 @@ Danach http://localhost:8000 öffnen.
 
 ## Einsatz von KI
 
-Diese Seite wurde mit Unterstützung von Claude (Anthropic) entwickelt, wie im Modul vorgesehen.
+Diese Seite wurde mit Unterstützung von Claude (Anthropic) entwickelt.
 Commits, an denen Claude mitgearbeitet hat, sind mit `Co-Authored-By: Claude` gekennzeichnet.
