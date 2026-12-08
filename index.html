@@ -11,6 +11,7 @@
   <link rel="stylesheet" href="css/tokens.css">
   <link rel="stylesheet" href="css/base.css">
   <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
   <script type="module" src="js/main.js"></script>
 </head>
 <body>
@@ -18,8 +19,11 @@
 
   <header class="site-header">
     <nav class="nav" aria-label="Hauptnavigation">
-      <a class="nav__brand" href="#top">EJ</a>
-      <ul class="nav__list">
+      <a class="nav__brand" href="#top">EJ<span>.</span></a>
+      <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="nav-list" aria-label="Menü öffnen">
+        <span class="nav__toggle-bar" aria-hidden="true"></span>
+      </button>
+      <ul class="nav__list" id="nav-list">
         <li><a class="nav__link" href="#about">Über mich</a></li>
         <li><a class="nav__link" href="#skills">Skills</a></li>
         <li><a class="nav__link" href="#projects">Projekte</a></li>
