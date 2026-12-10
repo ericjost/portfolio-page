@@ -11,6 +11,10 @@ function init() {
   initNav();
   initTheme();
   initTimeline();
+  // D3 wird nur bei Bedarf geladen, damit ein CDN-Ausfall den Rest der Seite nicht blockiert.
+  import('./charts/skills.js')
+    .then(({ initSkillsChart }) => initSkillsChart())
+    .catch((error) => console.error('Skills-Diagramm konnte nicht geladen werden:', error));
 }
 
 init();

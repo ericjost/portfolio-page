@@ -203,3 +203,15 @@
   .nav__list { margin-left: auto; }
   .nav__actions { order: 2; }
 }
+
+/* ==========================================================================
+   Komponenten: Skills-Diagramm (D3)
+   ========================================================================== */
+.skills-chart { width: 100%; min-height: 12rem; }
+.skills-chart__svg { display: block; max-width: 100%; overflow: visible; }
+.skills-chart__label { fill: var(--color-text); font-size: 0.875rem; }
+.skills-chart__track { fill: var(--color-surface-2); }
+.skills-chart__bar { fill: var(--color-accent); }
+.skills-chart__bar--business { fill: var(--color-warning); }
+.skills-chart__grid line { stroke: var(--color-border-subtle); }
+.skills-chart__grid text { fill: var(--color-text-subtle); font-size: 0.75rem; }

@@ -1,0 +1,11 @@
+[
+  { "name": "DevOps / CI-CD", "level": 5, "group": "Technik" },
+  { "name": "Git", "level": 5, "group": "Technik" },
+  { "name": "Linux", "level": 4, "group": "Technik" },
+  { "name": "Docker / Container", "level": 4, "group": "Technik" },
+  { "name": "Netzwerk / Homelab", "level": 4, "group": "Technik" },
+  { "name": "Scrum / SAFe", "level": 4, "group": "Business" },
+  { "name": "Business-Analyse", "level": 4, "group": "Business" },
+  { "name": "Web (HTML, CSS, JS)", "level": 3, "group": "Technik" },
+  { "name": "Python", "level": 3, "group": "Technik" }
+]
