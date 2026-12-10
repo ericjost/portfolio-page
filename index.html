@@ -36,13 +36,37 @@
 
   <main id="main">
     <section id="top" class="hero">
-      <p class="hero__eyebrow">Wirtschaftsinformatiker · Bern</p>
-      <h1 class="hero__title">Eric Jost</h1>
-      <p class="hero__lead">Ich verbinde Business und Technik.</p>
+      <div class="hero__text">
+        <p class="hero__eyebrow">Wirtschaftsinformatiker · Bern</p>
+        <h1 class="hero__title">Eric Jost</h1>
+        <p class="hero__lead">Ich verbinde Business und Technik: sieben Jahre DevOps bei Swisscom, heute Wirtschaftsinformatiker bei Visana und Student in Digital Business &amp; AI an der BFH.</p>
+        <div class="hero__actions">
+          <a class="button button--primary" href="#projects">Projekte ansehen</a>
+          <a class="button button--secondary" href="#contact">Kontakt aufnehmen</a>
+        </div>
+      </div>
+      <picture class="hero__portrait">
+        <source srcset="assets/img/eric-jost.webp" type="image/webp">
+        <img src="assets/img/eric-jost.jpg" alt="Porträt von Eric Jost" width="400" height="400">
+      </picture>
     </section>
 
     <section id="about" class="section" aria-labelledby="about-title">
       <h2 id="about-title" class="section__title">Über mich</h2>
+      <div class="split">
+        <div class="about__text">
+          <p>Nach der Lehre als Informatiker EFZ bei Swisscom habe ich dort sieben Jahre als DevOps Engineer gearbeitet und Build- und Deployment-Prozesse betreut. Seit 2025 arbeite ich bei Visana an der Schnittstelle zwischen Fachbereich und IT.</p>
+          <p>Zertifiziert als SAFe® 4 Scrum Master und mit dem Cambridge Certificate in Advanced English (C1).</p>
+          <h3 class="about__subtitle">Ausserhalb der Arbeit</h3>
+          <ul class="chips" aria-label="Hobbys">
+            <li class="chip">Golf</li>
+            <li class="chip">Gym</li>
+            <li class="chip">Homelab</li>
+            <li class="chip">Renovieren</li>
+          </ul>
+        </div>
+        <ol class="timeline" data-timeline aria-label="Lebenslauf"></ol>
+      </div>
     </section>
 
     <section id="skills" class="section" aria-labelledby="skills-title">

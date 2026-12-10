@@ -113,3 +113,65 @@
     box-shadow: none;
   }
 }
+
+/* ==========================================================================
+   Komponenten: Buttons, Chips, Timeline
+   ========================================================================== */
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 3rem;
+  padding: 0 var(--space-6);
+  border: 1px solid transparent;
+  border-radius: var(--radius-md);
+  font-weight: 600;
+  cursor: pointer;
+  transition: background var(--transition), border-color var(--transition), color var(--transition);
+}
+
+.button--primary { background: var(--color-accent); color: var(--color-on-accent); }
+.button--primary:hover { background: var(--color-accent-strong); color: var(--color-on-accent); }
+.button--secondary { border-color: var(--color-border); color: var(--color-text); }
+.button--secondary:hover { border-color: var(--color-accent); color: var(--color-text); }
+
+.chips { display: flex; flex-wrap: wrap; gap: var(--space-2); margin: 0; padding: 0; list-style: none; }
+
+.chip {
+  padding: var(--space-1) var(--space-4);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-pill);
+  background: var(--color-surface);
+  color: var(--color-text);
+  font-size: var(--fs-sm);
+}
+
+.timeline {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-6);
+  margin: 0;
+  padding: 0 0 0 var(--space-6);
+  list-style: none;
+  border-left: 2px solid var(--color-border);
+}
+
+.timeline__item { position: relative; }
+
+.timeline__item::before {
+  content: "";
+  position: absolute;
+  left: calc(var(--space-6) * -1 - 7px);
+  top: 0.35rem;
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: var(--color-bg);
+  border: 2px solid var(--color-accent);
+}
+
+.timeline__item--work::before { background: var(--color-accent); }
+.timeline__period { color: var(--color-accent); font-size: var(--fs-sm); font-weight: 600; }
+.timeline__title { margin-top: var(--space-1); font-family: var(--font-body); font-size: var(--fs-base); font-weight: 600; }
+.timeline__place { color: var(--color-text-muted); font-size: var(--fs-sm); }
+.timeline__error { color: var(--color-danger); }

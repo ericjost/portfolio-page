@@ -97,3 +97,31 @@ main { display: block; }
 @media (min-width: 1440px) {
   :root { --container: 76rem; }
 }
+
+/* Hero mit Porträt */
+.hero__text { display: flex; flex-direction: column; gap: var(--space-4); }
+
+.hero__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-3);
+  margin-top: var(--space-4);
+}
+
+.hero__portrait img {
+  width: clamp(10rem, 40vw, 15rem);
+  aspect-ratio: 1;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 3px solid var(--color-border);
+}
+
+@media (min-width: 768px) {
+  .hero { flex-direction: row; align-items: center; justify-content: space-between; gap: var(--space-12); }
+  .hero__text { flex: 1 1 32rem; min-width: 0; }
+  .hero__portrait { flex: 0 0 auto; }
+}
+
+/* Über mich */
+.about__text { display: flex; flex-direction: column; gap: var(--space-4); color: var(--color-text-muted); font-size: var(--fs-md); }
+.about__subtitle { margin-top: var(--space-4); color: var(--color-text); font-size: var(--fs-base); }
