@@ -175,3 +175,31 @@
 .timeline__title { margin-top: var(--space-1); font-family: var(--font-body); font-size: var(--fs-base); font-weight: 600; }
 .timeline__place { color: var(--color-text-muted); font-size: var(--fs-sm); }
 .timeline__error { color: var(--color-danger); }
+
+/* ==========================================================================
+   Komponenten: Theme-Umschalter
+   ========================================================================== */
+.nav__actions { display: flex; align-items: center; gap: var(--space-2); }
+
+.theme-toggle {
+  width: var(--tap-target);
+  height: var(--tap-target);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid var(--color-border);
+  border-radius: 50%;
+  background: var(--color-surface);
+  cursor: pointer;
+  transition: border-color var(--transition);
+}
+
+.theme-toggle:hover { border-color: var(--color-accent); }
+.theme-toggle__icon--sun { display: none; }
+[data-theme="light"] .theme-toggle__icon--sun { display: block; }
+[data-theme="light"] .theme-toggle__icon--moon { display: none; }
+
+@media (min-width: 900px) {
+  .nav__list { margin-left: auto; }
+  .nav__actions { order: 2; }
+}
