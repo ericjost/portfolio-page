@@ -1,0 +1,6 @@
+[
+  { "id": "moossee", "name": "Golfclub Moossee", "place": "Münchenbuchsee", "latitude": 47.0215, "longitude": 7.4740 },
+  { "id": "blumisberg", "name": "Golf & Country Club Blumisberg", "place": "Wünnewil", "latitude": 46.8700, "longitude": 7.2530 },
+  { "id": "oberburg", "name": "Golfpark Oberburg", "place": "Oberburg", "latitude": 47.0400, "longitude": 7.6200 },
+  { "id": "wylihof", "name": "Golfclub Wylihof", "place": "Luterbach", "latitude": 47.2150, "longitude": 7.5850 }
+]

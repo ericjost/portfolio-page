@@ -6,6 +6,7 @@ import { initNav } from './ui/nav.js';
 import { initTimeline } from './ui/timeline.js';
 import { initTheme } from './ui/theme.js';
 import { initProjects } from './ui/projects.js';
+import { initGolf } from './ui/golf.js';
 
 function init() {
   document.documentElement.classList.add('js');
@@ -13,6 +14,7 @@ function init() {
   initTheme();
   initTimeline();
   initProjects();
+  initGolf();
   // D3 wird nur bei Bedarf geladen, damit ein CDN-Ausfall den Rest der Seite nicht blockiert.
   import('./charts/skills.js')
     .then(({ initSkillsChart }) => initSkillsChart())
