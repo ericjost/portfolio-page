@@ -215,3 +215,51 @@
 .skills-chart__bar--business { fill: var(--color-warning); }
 .skills-chart__grid line { stroke: var(--color-border-subtle); }
 .skills-chart__grid text { fill: var(--color-text-subtle); font-size: 0.75rem; }
+
+/* ==========================================================================
+   Komponenten: Filter und Projektkarten
+   ========================================================================== */
+.filter { display: flex; flex-wrap: wrap; gap: var(--space-2); margin-bottom: var(--space-6); }
+
+.filter__button {
+  min-height: var(--tap-target);
+  padding: 0 var(--space-4);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-pill);
+  background: transparent;
+  cursor: pointer;
+  transition: background var(--transition), border-color var(--transition);
+}
+
+.filter__button:hover { border-color: var(--color-accent); }
+.filter__button[aria-pressed="true"] { background: var(--color-accent); border-color: var(--color-accent); color: var(--color-on-accent); font-weight: 600; }
+
+.project-card {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+  padding: var(--space-6);
+  border: 1px solid var(--color-border-subtle);
+  border-radius: var(--radius-lg);
+  background: var(--color-surface);
+  transition: transform var(--transition), border-color var(--transition);
+}
+
+.project-card:hover { transform: translateY(-2px); border-color: var(--color-border); }
+.project-card[hidden] { display: none; }
+
+.project-card__badge {
+  align-self: flex-start;
+  padding: 2px var(--space-3);
+  border-radius: var(--radius-pill);
+  background: color-mix(in srgb, var(--color-accent) 15%, transparent);
+  color: var(--color-accent);
+  font-size: 0.75rem;
+  font-weight: 600;
+}
+
+.project-card__title { font-size: var(--fs-lg); }
+.project-card__text { flex-grow: 1; color: var(--color-text-muted); }
+.project-card__tags { display: flex; flex-wrap: wrap; gap: var(--space-2); margin: 0; padding: 0; list-style: none; font-size: 0.8125rem; color: var(--color-text-subtle); }
+.project-card__tags li::before { content: "#"; }
+.error-text { color: var(--color-danger); }

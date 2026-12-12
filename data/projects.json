@@ -1,0 +1,26 @@
+[
+  {
+    "title": "Homelab",
+    "category": "homelab",
+    "description": "Mein eigener kleiner Serverraum zu Hause: Virtualisierung, Container und Netzwerk zum Lernen und Ausprobieren.",
+    "tags": ["Virtualisierung", "Docker", "Netzwerk"]
+  },
+  {
+    "title": "CI/CD-Pipelines bei Swisscom",
+    "category": "work",
+    "description": "Als DevOps Engineer habe ich Build- und Deployment-Prozesse aufgebaut und betreut.",
+    "tags": ["DevOps", "Automatisierung", "Git"]
+  },
+  {
+    "title": "Renovationsprojekt",
+    "category": "renovation",
+    "description": "Planung und Umsetzung eines Renovationsprojekts – vom Budget bis zur letzten Fuge.",
+    "tags": ["Planung", "Handwerk"]
+  },
+  {
+    "title": "Diese Portfolioseite",
+    "category": "work",
+    "description": "Responsive Portfolioseite mit Vanilla JavaScript, D3.js, Leaflet und offenen APIs für das Modul Web Engineering an der BFH.",
+    "tags": ["HTML", "CSS", "JavaScript", "D3.js"]
+  }
+]
