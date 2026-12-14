@@ -315,3 +315,25 @@
 @media (min-width: 1024px) {
   .golf { grid-template-columns: minmax(0, 3fr) minmax(0, 2fr); }
 }
+
+/* ==========================================================================
+   Komponenten: 7-Tage-Diagramm (D3)
+   ========================================================================== */
+.forecast-chart {
+  margin: var(--space-6) 0 0;
+  padding: var(--space-6);
+  border: 1px solid var(--color-border-subtle);
+  border-radius: var(--radius-lg);
+  background: var(--color-surface);
+}
+
+.forecast-chart[hidden] { display: none; }
+.forecast-chart__caption { margin-bottom: var(--space-4); font-weight: 500; }
+.forecast-chart__plot { width: 100%; min-height: 220px; }
+.forecast-chart__svg { display: block; max-width: 100%; }
+.forecast-chart__bar--good { fill: var(--color-accent); }
+.forecast-chart__bar--ok { fill: var(--color-warning); }
+.forecast-chart__bar--bad { fill: var(--color-danger); }
+.forecast-chart__value { fill: var(--color-text); font-size: 0.8125rem; font-weight: 600; }
+.forecast-chart__y line { stroke: var(--color-border-subtle); }
+.forecast-chart__y text, .forecast-chart__x text { fill: var(--color-text-subtle); font-size: 0.75rem; }
