@@ -14,7 +14,7 @@ function init() {
   initTheme();
   initTimeline();
   initProjects();
-  initGolf();
+  initGolf().then((golf) => golf?.selectInitial());
   // D3 wird nur bei Bedarf geladen, damit ein CDN-Ausfall den Rest der Seite nicht blockiert.
   import('./charts/skills.js')
     .then(({ initSkillsChart }) => initSkillsChart())
