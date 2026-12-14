@@ -107,8 +107,18 @@
       </figure>
     </section>
 
-    <section id="transit" class="section" aria-labelledby="transit-title">
+    <section id="transit" class="section" aria-labelledby="transit-title" data-transit>
       <h2 id="transit-title" class="section__title">ÖV in deiner Nähe</h2>
+      <p class="section__lead">Mit deiner Erlaubnis sucht die Seite die nächsten Haltestellen und zeigt die Abfahrten. Dein Standort wird nicht gespeichert. Ohne Freigabe: Bern.</p>
+      <button class="button button--primary" type="button" data-transit-locate>Meinen Standort verwenden</button>
+      <p class="status-text transit__status" aria-live="polite" data-transit-status></p>
+      <div class="transit" data-transit-board hidden>
+        <label class="transit__label" for="transit-station">Haltestelle</label>
+        <select class="transit__select" id="transit-station" data-transit-station></select>
+        <ol class="departures" data-transit-list aria-label="Nächste Abfahrten"></ol>
+        <button class="button button--secondary" type="button" data-transit-more hidden>Weitere Abfahrten laden</button>
+        <p class="status-text">Daten: transport.opendata.ch</p>
+      </div>
     </section>
 
     <section id="contact" class="section" aria-labelledby="contact-title">
