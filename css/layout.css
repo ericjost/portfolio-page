@@ -131,3 +131,8 @@ main { display: block; }
   .hero__actions .button { width: 100%; }
   .section, .hero { padding-inline: var(--space-3); }
 }
+
+/* Porträt auf schmalen Bildschirmen zentrieren */
+@media (max-width: 767px) {
+  .hero__portrait { align-self: center; order: -1; }
+}
