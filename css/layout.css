@@ -134,5 +134,13 @@ main { display: block; }
 
 /* Porträt auf schmalen Bildschirmen zentrieren */
 @media (max-width: 767px) {
-  .hero__portrait { align-self: center; order: -1; }
+  .hero__portrait {
+    display: block;
+    width: fit-content;
+    margin-inline: auto;
+    align-self: center;
+    order: -1;
+  }
+
+  .hero__portrait img { margin-inline: auto; }
 }
