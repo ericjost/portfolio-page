@@ -16,7 +16,7 @@ Persönliche Portfolioseite für das Modul **Web Engineering** an der BFH (Abgab
 | Projekte | Karten aus `data/projects.json` mit Filter nach Kategorie |
 | Golfwetter | **Open-Meteo** Wettervorhersage + Luftqualität werden pro Platz zu einem Golf-Score (0–10) kombiniert; **Leaflet**-Karte und D3-Diagramm der nächsten 7 Tage |
 | ÖV in deiner Nähe | Geolocation → nächste Haltestellen und Abfahrten über **transport.opendata.ch**, weitere Abfahrten nachladbar |
-| Kontakt | Formular mit Live-Validierung (Formspree, falls konfiguriert, sonst Übergabe an LinkedIn) |
+| Kontakt | Direkter Link zu LinkedIn und GitHub |
 
 ## Technik
 
@@ -26,7 +26,7 @@ Persönliche Portfolioseite für das Modul **Web Engineering** an der BFH (Abgab
 - **Caching:** API-Antworten werden mit Ablaufzeit im `localStorage` gespeichert (Wetter 1 Stunde, Abfahrten 1 Minute); bei Netzwerkfehlern werden ältere Daten angezeigt
 - **Datenkombination:** Wetter und Luftqualität (zwei APIs) werden pro Platz und Tag zusammengeführt; Standort → Haltestellen → Abfahrten
 - **Pagination:** Abfahrten werden seitenweise ab der letzten angezeigten Abfahrt nachgeladen, Duplikate werden entfernt
-- Barrierefreiheit: semantische Landmarks, Skip-Link, Fokus-Stile, `aria-pressed`/`aria-invalid`, Textalternativen für Diagramme, `prefers-reduced-motion`
+- Barrierefreiheit: semantische Landmarks, Skip-Link, Fokus-Stile, `aria-pressed`, Textalternativen für Diagramme, `prefers-reduced-motion`
 
 ### Verwendete APIs (ohne API-Key)
 
@@ -47,10 +47,10 @@ css/
   components.css   Navigation, Buttons, Karten, Formular, Diagramme
 js/
   main.js          Einstiegspunkt
-  config.js        Einstellungen (Cache-Dauer, Formspree-ID, Fallback-Ort)
+  config.js        Einstellungen (Cache-Dauer, Fallback-Ort)
   theme-init.js    setzt das Theme vor dem ersten Rendern
   api/             cache.js, weather.js, transport.js
-  ui/              nav, theme, timeline, projects, golf, transit, form
+  ui/              nav, theme, timeline, projects, golf, transit
   charts/          skills.js, forecast.js (D3), golf-map.js (Leaflet)
 ```
 
