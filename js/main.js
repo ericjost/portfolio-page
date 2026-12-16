@@ -8,6 +8,7 @@ import { initTheme } from './ui/theme.js';
 import { initProjects } from './ui/projects.js';
 import { initGolf } from './ui/golf.js';
 import { initTransit } from './ui/transit.js';
+import { initContactForm } from './ui/form.js';
 
 function init() {
   document.documentElement.classList.add('js');
@@ -16,6 +17,7 @@ function init() {
   initTimeline();
   initProjects();
   initTransit();
+  initContactForm();
   initGolf().then(async (golf) => {
     if (!golf) return;
     try {

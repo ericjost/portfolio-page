@@ -123,11 +123,44 @@
 
     <section id="contact" class="section" aria-labelledby="contact-title">
       <h2 id="contact-title" class="section__title">Kontakt</h2>
+      <p class="section__lead">Fragen, Ideen oder einfach Hallo sagen – ich freue mich auf deine Nachricht.</p>
+      <div class="contact">
+        <form class="form" data-contact-form novalidate>
+          <div class="form__row">
+            <div class="form__field">
+              <label for="contact-name">Name</label>
+              <input id="contact-name" name="name" type="text" autocomplete="name" required aria-describedby="contact-name-error">
+              <p class="form__error" id="contact-name-error" aria-live="polite"></p>
+            </div>
+            <div class="form__field">
+              <label for="contact-email">E-Mail</label>
+              <input id="contact-email" name="email" type="email" autocomplete="email" required aria-describedby="contact-email-error">
+              <p class="form__error" id="contact-email-error" aria-live="polite"></p>
+            </div>
+          </div>
+          <div class="form__field">
+            <label for="contact-message">Nachricht</label>
+            <textarea id="contact-message" name="message" rows="5" required aria-describedby="contact-message-error"></textarea>
+            <p class="form__error" id="contact-message-error" aria-live="polite"></p>
+          </div>
+          <div class="form__honeypot" aria-hidden="true">
+            <label for="contact-website">Website</label>
+            <input id="contact-website" name="website" type="text" tabindex="-1" autocomplete="off">
+          </div>
+          <p class="form__hint" data-form-hint hidden>Die Nachricht wird in die Zwischenablage kopiert und mein LinkedIn-Profil geöffnet.</p>
+          <button class="button button--primary form__submit" type="submit">Nachricht senden</button>
+          <p class="form__status" role="status" data-form-status></p>
+        </form>
+        <ul class="social" aria-label="Profile">
+          <li><a class="social__link" href="https://www.linkedin.com/in/ericjost1/" rel="me noopener" target="_blank">LinkedIn</a></li>
+          <li><a class="social__link" href="https://github.com/ericjost" rel="me noopener" target="_blank">GitHub</a></li>
+        </ul>
+      </div>
     </section>
   </main>
 
   <footer class="site-footer">
-    <p>© 2026 Eric Jost</p>
+    <p>© 2026 Eric Jost · <a href="https://www.linkedin.com/in/ericjost1/" rel="noopener" target="_blank">LinkedIn</a> · <a href="https://github.com/ericjost" rel="noopener" target="_blank">GitHub</a></p>
   </footer>
 </body>
 </html>
