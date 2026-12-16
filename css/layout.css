@@ -125,3 +125,9 @@ main { display: block; }
 /* Über mich */
 .about__text { display: flex; flex-direction: column; gap: var(--space-4); color: var(--color-text-muted); font-size: var(--fs-md); }
 .about__subtitle { margin-top: var(--space-4); color: var(--color-text); font-size: var(--fs-base); }
+
+/* Sehr kleine Bildschirme (unter 360px): Buttons volle Breite, kleinere Innenabstände */
+@media (max-width: 359px) {
+  .hero__actions .button { width: 100%; }
+  .section, .hero { padding-inline: var(--space-3); }
+}

@@ -18,6 +18,7 @@ body {
   font-size: var(--fs-base);
   line-height: var(--lh-base);
   overflow-x: hidden;
+  overflow-wrap: break-word;
 }
 
 h1, h2, h3 {
@@ -26,6 +27,8 @@ h1, h2, h3 {
   line-height: var(--lh-tight);
   font-weight: 700;
 }
+
+h1, h2, h3 { text-wrap: balance; }
 
 p { margin: 0; }
 
@@ -39,7 +42,9 @@ a {
 
 a:hover { color: var(--color-accent-strong); }
 
-button, input, select, textarea { font: inherit; color: inherit; }
+button, input, select, textarea { font: inherit; color: inherit; max-width: 100%; }
+
+input:focus-visible, textarea:focus-visible, select:focus-visible { outline-offset: 1px; }
 
 :focus-visible {
   outline: 2px solid var(--color-accent);
